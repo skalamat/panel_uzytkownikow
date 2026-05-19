@@ -19,19 +19,24 @@ function Notatki() {
     };
 
     return <>
-        <h1>Notatki Page</h1>
-        <input
-            type="text"
-            value={notatka}
-            onChange={(e) => setNotatka(e.target.value)}
-            placeholder="Wpisz notatkę..."
-        />
-        <button onClick={() => ZapiszNotatke()}>Zapisz Notatkę</button>
-        <ul>
-            {notatki.map((notatka, index) => (
-                <li key={index}>{notatka}</li>
-            ))}
-        </ul>
+        <div className="container py-4">
+          <div className="p-4 bg-white rounded shadow-sm">
+            <h1 className="mb-4">Notatki Page</h1>
+            <input
+                type="text"
+                className="form-control mb-3"
+                value={notatka}
+                onChange={(e) => setNotatka(e.target.value)}
+                placeholder="Wpisz notatkę..."
+            />
+            <button className="btn btn-primary mb-3" onClick={() => ZapiszNotatke()}>Zapisz Notatkę</button>
+            <ul className="list-group">
+                {notatki.map((notatka, index) => (
+                    <li key={index} className="list-group-item">{notatka}</li>
+                ))}
+            </ul>
+          </div>
+        </div>
         </>
 }
 

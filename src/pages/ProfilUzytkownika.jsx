@@ -5,7 +5,13 @@ function ProfilUzytkownika() {
 
     const {nazwa} = useParams();
     return <>
-        <h1>Profil Użytkownika {nazwa}</h1>
+        <div className="container py-4">
+          <div className="card shadow-sm">
+            <div className="card-body">
+              <h1 className="card-title">Profil Użytkownika {nazwa}</h1>
+            </div>
+          </div>
+        </div>
         </>
 }
 
